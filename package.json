@@ -1,0 +1,29 @@
+{
+  "name": "ink-examples",
+  "version": "1.0.0",
+  "description": "Testing examples for ink terminal frontend framework",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx examples/basic.jsx",
+    "basic": "tsx examples/basic.jsx"
+  },
+  "keywords": [
+    "ink",
+    "terminal",
+    "cli",
+    "react",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ink": "^6.3.1",
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "@types/react": "^19.2.2",
+    "tsx": "^4.20.6"
+  }
+}
